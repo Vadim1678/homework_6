@@ -31,3 +31,15 @@ student3 = Student("Олег", 17, 11, 10)
 student1.get_info()
 student2.get_info()
 student3.get_info()
+
+students = [student1, student2, student3]
+
+for student in students:
+    print("Перевірка методів:")
+    student.get_info()
+    student.update_age()
+    student.update_grade()
+    student.update_score(student.average_score + 0.5)
+
+    print("\nОновлена інформація:")
+    student.get_info()
